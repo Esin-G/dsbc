@@ -1,0 +1,12 @@
+
+İşlem #4 | Risk: %41.8 | Veri uydurmuyorum. CFPB (Tüketici Finansal Koruma Bürosu) kuralına göre, yetkisiz işlemleri bankaya bildirmek için **60 gün** yasal hakkın var. 
+
+İşlem #4'ün %41.8 risk skoru, bu süre aşılmadan derhal incelenmesi gerektiğini gösterir.
+
+İşlem #0 | Risk: %3.8 | İşlem #0 için risk skoru %3.8'dir; bu, işlemin güvenli sınırlarda olduğunu (düşük risk) gösterir. CFPB'nin 60 günlük bildirim kuralı yasal bir haktır, ancak bu işlemde anomali veya şüphe uyandıran bir durum tespit edilmemiştir.
+
+İşlem #1 | Risk: %2.0 | İşlem #1'in risk skoru %2.0'dir; bu, sistemin bu işlemi son derece güvenli ve normal olarak değerlendirdiğini gösterir. CFPB'nin 60 günlük bildirim hakkı yasal bir güvencedir, ancak bu düşük riskli işlemde şüpheli bir durum yoktur.
+
+İşlem #2 | Risk: %5.6 | İşlem #2'nin risk skoru %5.6'dır; bu, işlemin güvenli bölgede olduğunu ve olağan dışı bir tehdit barındırmadığını gösterir. CFPB'nin 60 günlük bildirim hakkı yasal bir güvenlik ağıdır, ancak bu düşük riskli işlem için şüpheli bir durum bulunmuyor.
+
+İşlem #3 | Risk: %1.7 | İşlem #3'ün risk skoru %1.7'dir; bu, işlemin son derece güvenli olduğunu ve normal kullanıcı alışkanlıklarıyla eşleştiğini gösterir. CFPB'nin 60 günlük bildirim hakkı yasal bir güvencedir, ancak bu düşük riskli işlemde herhangi bir şüpheli durum yoktur.

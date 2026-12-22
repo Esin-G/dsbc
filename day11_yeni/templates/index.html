@@ -1,0 +1,99 @@
+ <!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Salary Prediction</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', sans-serif;
+        }
+        body {
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: linear-gradient(135deg, #141e30, #243b55);
+            color: #fff;
+        }
+        .container {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 30px 40px;
+            border-radius: 15px;
+            width: 100%;
+            max-width: 420px;
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+        }
+        h1 {
+            text-align: center;
+            margin-bottom: 20px;
+            font-size: 22px;
+        }
+        input {
+            width: 100%;
+            padding: 10px;
+            margin: 8px 0 15px 0;
+            border: none;
+            border-radius: 8px;
+            outline: none;
+        }
+        .buttons {
+            display: flex;
+            gap: 10px;
+        }
+        button {
+            flex: 1;
+            padding: 12px;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            font-weight: bold;
+            background: #28a745;
+            color: white;
+        }
+        button.reset {
+            background: #dc3545;
+        }
+        .result {
+            margin-top: 20px;
+            padding: 15px;
+            background: rgba(0, 0, 0, 0.3);
+            border-radius: 8px;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>AI Destekli Maaş Tahmin Sistemi</h1>
+        <form action="/predict" method="POST">
+            <label>İsim:</label>
+            <input type="text" name="name" required>
+
+            <label>Tecrübe (Yıl):</label>
+            <input type="number" name="experience" required>
+
+            <label>Yazılı Sınav:</label>
+            <input type="number" name="test_score" required>
+
+            <label>Sözlü Sınav:</label>
+            <input type="number" name="interview_score" required>
+
+            <div class="buttons">
+                <button type="submit">Tahmin Et</button>
+                <button type="reset" class="reset">Temizle</button>
+            </div>
+        </form>
+
+        {% if prediction is defined and prediction is not none %}
+        <div class="result">
+            <h3>Merhaba, {{ name }}</h3>
+            <p>Süper Zeka tarafından tahmin edilen maaşınız: <strong>{{ prediction }}</strong></p>
+        </div>
+        {% endif %}
+    </div>
+</body>
+</html>
